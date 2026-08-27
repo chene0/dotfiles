@@ -1,0 +1,21 @@
+.agents/
+.codex/
+
+# Machine-local overrides and secrets
+*.local
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Generated application state
+herdr/.config/herdr/*.log*
+herdr/.config/herdr/*.sock
+herdr/.config/herdr/.plugins.lock
+herdr/.config/herdr/release-notes.json
+herdr/.config/herdr/session.json
+herdr/.config/herdr/sessions/
+
+# Platform metadata
+.DS_Store

@@ -1,0 +1,29 @@
+onboarding = false
+
+[ui.toast]
+delivery = "system"
+
+[theme]
+name = "catppuccin"
+auto_switch = false
+
+[keys]
+# Press Ctrl-b, release it, then press the remaining key.
+prefix = "ctrl+b"
+
+# Open workspace navigator.
+workspace_picker = "prefix+w"
+
+# Cycle workspaces.
+previous_workspace = "prefix+left"
+next_workspace = "prefix+right"
+
+# Jump directly to workspace 1–9.
+switch_workspace = "prefix+shift+1..9"
+
+# Cycle agents shown in the agent panel.
+previous_agent = "prefix+alt+p"
+next_agent = "prefix+alt+n"
+
+# Jump directly to agent 1–9.
+focus_agent = "prefix+alt+1..9"
