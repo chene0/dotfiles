@@ -133,3 +133,5 @@ fi
 
 # Keep machine- or project-specific paths and secrets outside this repository.
 [[ -r "$HOME/.zshrc.local" ]] && source "$HOME/.zshrc.local"
+export PATH="/opt/homebrew/opt/trash/bin:$PATH"
+source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
