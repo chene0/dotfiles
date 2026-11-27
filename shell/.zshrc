@@ -1,5 +1,6 @@
 # If you come from bash you might have to change your $PATH.
 export PATH="$HOME/bin:$HOME/.local/bin:/usr/local/bin:$PATH"
+export PATH="/Library/TeX/texbin:$PATH"
 export XDG_DATA_DIRS="/var/lib/flatpak/exports/share:$HOME/.local/share/flatpak/exports/share${XDG_DATA_DIRS:+:$XDG_DATA_DIRS}"
 
 # Path to your Oh My Zsh installation.
@@ -77,6 +78,9 @@ plugins=(git sudo zsh-autosuggestions zsh-syntax-highlighting)
 
 # User configuration
 
+export EDITOR=nvim
+export OMP_PROFILE=chene0
+
 # export MANPATH="/usr/local/man:$MANPATH"
 
 # You may need to manually set your language environment
@@ -104,7 +108,7 @@ plugins=(git sudo zsh-autosuggestions zsh-syntax-highlighting)
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 alias t='kitty'
-
+alias pip='pip3'
 
 # Only run fastfetch if we are in a top-level interactive shell
 if [[ -o interactive && -z "$TERMINAL_CONTEXT" ]] && command -v fastfetch >/dev/null; then
@@ -134,4 +138,27 @@ fi
 # Keep machine- or project-specific paths and secrets outside this repository.
 [[ -r "$HOME/.zshrc.local" ]] && source "$HOME/.zshrc.local"
 export PATH="/opt/homebrew/opt/trash/bin:$PATH"
+export PATH="/opt/homebrew/opt/libpq/bin:$PATH"
 source /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
+
+# Set up fzf key bindings and fuzzy completion
+source <(fzf --zsh)
+# The following lines have been added by Docker Desktop to enable Docker CLI completions.
+fpath=(/Users/ethanchen/.docker/completions $fpath)
+autoload -Uz compinit
+compinit
+# End of Docker CLI completions
+
+# The next line updates PATH for the Google Cloud SDK.
+if [ -f '/Users/ethanchen/google-cloud-sdk/path.zsh.inc' ]; then . '/Users/ethanchen/google-cloud-sdk/path.zsh.inc'; fi
+
+# The next line enables shell command completion for gcloud.
+if [ -f '/Users/ethanchen/google-cloud-sdk/completion.zsh.inc' ]; then . '/Users/ethanchen/google-cloud-sdk/completion.zsh.inc'; fi
+
+# pnpm
+export PNPM_HOME="/Users/ethanchen/Library/pnpm"
+case ":$PATH:" in
+  *":$PNPM_HOME/bin:"*) ;;
+  *) export PATH="$PNPM_HOME/bin:$PATH" ;;
+esac
+# pnpm end

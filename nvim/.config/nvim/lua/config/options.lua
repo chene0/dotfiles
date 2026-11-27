@@ -4,7 +4,15 @@
 vim.g.mapleader = " " -- Your main leader (Space)
 vim.g.maplocalleader = "\\" -- Your local leader (MUST be two)
 
-vim.g.vimtex_view_method = "zathura"
+-- Linux
+-- vim.g.vimtex_view_method = "zathura"
+
+-- MacOS
+vim.g.vimtex_view_method = "general"
+vim.g.vimtex_view_general_viewer = "zathura"
+vim.g.vimtex_view_general_options = "--fork @pdf"
+
+vim.g.lazyvim_prettier_needs_config = true
 
 vim.opt.conceallevel = 0
 
