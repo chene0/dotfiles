@@ -9,8 +9,8 @@ vim.g.maplocalleader = "\\" -- Your local leader (MUST be two)
 
 -- MacOS
 vim.g.vimtex_view_method = "general"
-vim.g.vimtex_view_general_viewer = "zathura"
-vim.g.vimtex_view_general_options = "--fork @pdf"
+vim.g.vimtex_view_general_viewer = "/opt/homebrew/opt/zathura/bin/zathura"
+vim.g.vimtex_view_general_options = "-p /opt/homebrew/opt/zathura-pdf-poppler @pdf"
 
 vim.g.lazyvim_prettier_needs_config = true
 

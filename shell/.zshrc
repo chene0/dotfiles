@@ -109,6 +109,7 @@ export OMP_PROFILE=chene0
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 alias t='kitty'
 alias pip='pip3'
+alias v='nvim .'
 
 # Only run fastfetch if we are in a top-level interactive shell
 if [[ -o interactive && -z "$TERMINAL_CONTEXT" ]] && command -v fastfetch >/dev/null; then
@@ -162,3 +163,9 @@ case ":$PATH:" in
   *) export PATH="$PNPM_HOME/bin:$PATH" ;;
 esac
 # pnpm end
+
+# fnm
+FNM_PATH="/opt/homebrew/opt/fnm/bin"
+if [ -d "$FNM_PATH" ]; then
+  eval "$(fnm env --shell zsh)"
+fi
