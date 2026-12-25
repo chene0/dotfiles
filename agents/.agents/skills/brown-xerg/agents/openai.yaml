@@ -1,0 +1,6 @@
+interface:
+  display_name: "Brown Xerg"
+  short_description: "Compare independent proposals and resolve design trade-offs"
+  default_prompt: "Use $brown-xerg to convene a three-member council on this problem. Compare alternatives, validate the recommendation and obtain a fresh review. Keep supporting details in linked appendices."
+policy:
+  allow_implicit_invocation: false
